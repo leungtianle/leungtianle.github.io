@@ -217,6 +217,51 @@ function renderAbout(about) {
   )).join('');
 }
 
+function initEmailContact(email) {
+  if (!email) return;
+  const dialog = document.getElementById('email-dialog');
+  if (typeof dialog.showModal !== 'function') return;
+  const address = document.getElementById('contact-email-address');
+  const copyButton = document.getElementById('copy-email');
+  const gmail = document.getElementById('gmail-compose');
+  const mailApp = document.getElementById('mail-app-compose');
+  const mailto = `mailto:${email}`;
+  address.value = email;
+  gmail.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`;
+  mailApp.href = mailto;
+
+  document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+    if (link.getAttribute('href') !== mailto || dialog.contains(link)) return;
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.setAttribute('aria-controls', dialog.id);
+    link.addEventListener('click', event => {
+      // Keep the browser's standard behavior for opening a link in another tab.
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      copyButton.textContent = 'Copy email';
+      setText('email-copy-status', '');
+      dialog.showModal();
+    });
+  });
+  document.getElementById('email-dialog-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const bounds = dialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+  });
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(email);
+      copyButton.textContent = 'Copied';
+      setText('email-copy-status', 'Email address copied.');
+    } catch {
+      address.focus();
+      address.select();
+      setText('email-copy-status', 'Address selected. Press Ctrl+C or Command+C to copy.');
+    }
+  });
+}
+
 function renderNews(news) {
   toggleSection('news', news.length > 0);
   document.getElementById('news-list').innerHTML = news.map(({ values }) => {
@@ -391,6 +436,7 @@ async function init() {
     renderExperience(content.experience);
     renderAwards(content.awards);
     document.getElementById('content-status').hidden = true;
+    initEmailContact(content.profile.Email);
     initPublicationFilters();
     initNavigation();
     // Sections gain their final heights only after the Markdown is rendered.

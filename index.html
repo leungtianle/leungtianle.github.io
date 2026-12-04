@@ -12,8 +12,8 @@
     <meta property="og:image" content="https://leungtianle.github.io/assets/profile.jpg">
     <link rel="canonical" href="https://leungtianle.github.io/">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <link rel="stylesheet" href="assets/style.css">
-    <script src="assets/site.js" defer></script>
+    <link rel="stylesheet" href="assets/style.css?v=20261204-contact">
+    <script src="assets/site.js?v=20261204-contact" defer></script>
     <title>Tianle Liang · Academic Homepage</title>
   </head>
   <body>
@@ -107,5 +107,23 @@
         </footer>
       </main>
     </div>
+    <dialog class="email-dialog" id="email-dialog" aria-labelledby="email-dialog-title" aria-describedby="email-dialog-description">
+      <div class="email-dialog-heading">
+        <h2 id="email-dialog-title">Let's connect</h2>
+        <button class="email-dialog-close" id="email-dialog-close" type="button" aria-label="Close contact options" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p id="email-dialog-description">Choose how you'd like to get in touch.</p>
+      <div class="email-address-row">
+        <input id="contact-email-address" type="text" readonly aria-label="Email address">
+        <button class="email-action" id="copy-email" type="button">Copy email</button>
+      </div>
+      <div class="email-dialog-actions">
+        <a class="email-action email-action-primary" id="gmail-compose" target="_blank" rel="noopener noreferrer">Write in Gmail</a>
+        <a class="email-action" id="mail-app-compose">Use mail app</a>
+      </div>
+      <p class="email-copy-status" id="email-copy-status" role="status"></p>
+    </dialog>
   </body>
 </html>

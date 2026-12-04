@@ -35,7 +35,6 @@ I am particularly interested in how speech and text capabilities are organized i
 I am actively looking for academic collaboration; feel free to contact me via email at [leungtianle@gmail.com](mailto:leungtianle@gmail.com).
 
 # News
-- 2026 | Our survey **Speaking While Listening** was accepted to the **EMNLP 2026 Main Conference**.
 - 2026 | **VoxMind** was accepted to the **ACL 2026 Main Conference**.
 - 2026.02 | The preprint of **WavBench** was released on [arXiv](https://arxiv.org/abs/2602.12135).
 - 2025.05 | The preprint of **WavReward** was released on [arXiv](https://arxiv.org/abs/2505.09558).

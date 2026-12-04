@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Tianle Liang, master's student at Zhejiang University. Research in spoken dialogue, audio language models, reinforcement learning, and AI agents.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tianle Liang · Academic Homepage">
+    <meta property="og:description" content="Research in spoken dialogue, audio language models, reinforcement learning, and AI agents.">
+    <meta property="og:url" content="https://leungtianle.github.io/">
+    <meta property="og:image" content="https://leungtianle.github.io/assets/profile.jpg">
+    <link rel="canonical" href="https://leungtianle.github.io/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/site.js" defer></script>
+    <title>Tianle Liang · Academic Homepage</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="home-link" href="#top" aria-label="Back to homepage">
+          <span class="brand-mark" id="brand-mark" aria-hidden="true">TL.</span>
+          <span id="header-name">Tianle Liang</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span>Menu</span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="#about" data-nav="about" aria-current="location">About</a>
+          <a href="#news" data-nav="news">News</a>
+          <a href="#publications" data-nav="publications">Publications</a>
+          <a href="#education" data-nav="education">Education</a>
+          <a href="#internships" data-nav="internships">Internships</a>
+          <a href="#awards" data-nav="awards">Awards</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="content-status" id="content-status" role="status">Loading homepage…</div>
+    <noscript><p class="content-error">JavaScript is required to load <code>content.md</code>.</p></noscript>
+
+    <div class="page-shell">
+      <aside class="profile" aria-label="Profile and links">
+        <div class="portrait-wrap">
+          <img class="portrait" id="profile-avatar" width="1024" height="1024" alt="" fetchpriority="high">
+        </div>
+        <div class="profile-body">
+          <div class="profile-intro">
+            <h1><span id="profile-name"></span><span class="profile-name-cn" id="profile-name-cn" lang="zh-CN"></span></h1>
+            <p class="profile-role" id="profile-role"></p>
+            <p class="profile-affiliation" id="profile-affiliation"></p>
+          </div>
+          <div class="profile-contact">
+            <p class="profile-location" id="profile-location"></p>
+            <div class="profile-links" id="profile-links"></div>
+          </div>
+          <div class="profile-research">
+            <h2>Research focus</h2>
+            <p class="profile-note" id="profile-note"></p>
+          </div>
+        </div>
+      </aside>
+
+      <main id="main">
+        <section class="section" id="about" aria-labelledby="about-heading" data-section="about">
+          <div class="section-heading"><h2 id="about-heading">About me</h2><span class="section-note">Research &amp; interests</span></div>
+          <div class="about-content" id="about-content"></div>
+        </section>
+
+        <section class="section" id="news" aria-labelledby="news-heading" data-section="news">
+          <div class="section-heading"><h2 id="news-heading">News</h2><span class="section-note">Recent updates</span></div>
+          <ol class="news-list" id="news-list"></ol>
+        </section>
+
+        <section class="section" id="publications" aria-labelledby="publications-heading" data-section="publications">
+          <div class="section-heading"><h2 id="publications-heading">Publications</h2><span class="section-note" id="publication-count"></span></div>
+          <div class="publication-filters" role="group" aria-label="Filter publications">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All papers</button>
+            <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">Conference</button>
+            <button class="filter-button" type="button" data-filter="preprint" aria-pressed="false">Preprints</button>
+          </div>
+          <p class="sr-only" id="publication-filter-status" role="status"></p>
+          <div class="publication-list" id="publication-list"></div>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-heading" data-section="education">
+          <div class="section-heading"><h2 id="education-heading">Education</h2></div>
+          <div class="experience-list" id="education-list"></div>
+        </section>
+
+        <section class="section" id="internships" aria-labelledby="internships-heading" data-section="internships">
+          <div class="section-heading"><h2 id="internships-heading">Internships</h2></div>
+          <div class="experience-list" id="internship-list"></div>
+        </section>
+
+        <section class="section" id="awards" aria-labelledby="awards-heading" data-section="awards">
+          <div class="section-heading"><h2 id="awards-heading">Honors &amp; awards</h2></div>
+          <div class="honors-list" id="honors-list"></div>
+        </section>
+
+        <footer class="footer">
+          <div class="contact-panel"><p id="footer-note"></p><a id="footer-email"></a></div>
+          <div class="footer-bottom"><span id="copyright"></span><a href="#top">Back to top</a></div>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

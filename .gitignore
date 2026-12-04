@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+
+# Original image source; the published avatar is assets/profile.jpg.
+/figs/
